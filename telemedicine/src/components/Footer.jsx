@@ -16,7 +16,7 @@ const Footer = () => {
       <h3 >Your email</h3>
       <input placeholder='Enter your email' className='bg-gray-700 mt-3 h-15 w-125 rounded p-5 mb-3'></input>
       <h3 >Write your message here</h3>
-      <input placeholder='Enter your email' className='bg-gray-700 pb-40 mt-3 h-50 w-125 rounded p-5 mb-3'></input>
+      <input placeholder='Enter your queries or message' className='bg-gray-700 pb-40 mt-3 h-50 w-125 rounded p-5 mb-3'></input>
       <button className='px-5 py-3 h-15 bg-gradient-to-r from-indigo-700 via-blue-500 to-cyan-300 rounded-full'>Submit Now</button>
 
       </div>
