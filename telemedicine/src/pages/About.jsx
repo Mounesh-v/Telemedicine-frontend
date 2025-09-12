@@ -1,5 +1,5 @@
 import React from 'react'
-
+import Faq from '../components/Faq'
 const About = () => {
   return (
     <div className='text-gray-700'>
@@ -19,9 +19,9 @@ const About = () => {
                  <button className='mt-6 bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 w-40 ml-20 mb-10'>Read more</button>
                  </div>
       </div>
-      <div className='flex flex-col items-center justify-center mb-20 bg-blue-200 pt-30 rounded-b-2xl shadow-md'>
-        <h1 className='text-7xl font-semibold'>How it Works</h1>
-        <video src="/assets/howitworks.mp4" controls className='h-96 w-2xl rounded-lg shadow-md mt-10 mb-20' />
+     <div>
+      <h1 className='text-7xl font-semibold text-center pb-10'>Frequently Asked Questions</h1>
+      <Faq />
       </div>
       <div>
         <h1 className='text-7xl font-semibold text-center'>Impact</h1>
