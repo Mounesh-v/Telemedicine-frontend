@@ -254,7 +254,9 @@ const Home = () => {
           <p>&copy; 2024 Telecure. All rights reserved.</p>
         </footer>
       </div>
+      {console.log("Home Page Rendered")}
     </div>
+    
   )
 }
 
